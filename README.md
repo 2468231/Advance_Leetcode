@@ -161,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/2468231/Advance_Leetcode/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/2468231/Advance_Leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/2468231/Advance_Leetcode/tree/master/0009-palindrome-number) |
+| [0507-perfect-number](https://github.com/2468231/Advance_Leetcode/tree/master/0507-perfect-number) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/2468231/Advance_Leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/2468231/Advance_Leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3870-count-commas-in-range](https://github.com/2468231/Advance_Leetcode/tree/master/3870-count-commas-in-range) |
