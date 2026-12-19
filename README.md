@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/2468231/Advance_Leetcode/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/2468231/Advance_Leetcode/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/2468231/Advance_Leetcode/tree/master/0200-number-of-islands) |
+| [0283-move-zeroes](https://github.com/2468231/Advance_Leetcode/tree/master/0283-move-zeroes) |
 | [0455-assign-cookies](https://github.com/2468231/Advance_Leetcode/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/2468231/Advance_Leetcode/tree/master/0485-max-consecutive-ones) |
 | [0542-01-matrix](https://github.com/2468231/Advance_Leetcode/tree/master/0542-01-matrix) |
@@ -255,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0088-merge-sorted-array](https://github.com/2468231/Advance_Leetcode/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/2468231/Advance_Leetcode/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/2468231/Advance_Leetcode/tree/master/0283-move-zeroes) |
 | [0455-assign-cookies](https://github.com/2468231/Advance_Leetcode/tree/master/0455-assign-cookies) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/2468231/Advance_Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Stack
