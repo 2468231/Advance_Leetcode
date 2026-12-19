@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0127-word-ladder](https://github.com/2468231/Advance_Leetcode/tree/master/0127-word-ladder) |
 | [0205-isomorphic-strings](https://github.com/2468231/Advance_Leetcode/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/2468231/Advance_Leetcode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/2468231/Advance_Leetcode/tree/master/0268-missing-number) |
 | [1331-rank-transform-of-an-array](https://github.com/2468231/Advance_Leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/2468231/Advance_Leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
 ## String
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/2468231/Advance_Leetcode/tree/master/0047-permutations-ii) |
 | [0088-merge-sorted-array](https://github.com/2468231/Advance_Leetcode/tree/master/0088-merge-sorted-array) |
 | [0242-valid-anagram](https://github.com/2468231/Advance_Leetcode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/2468231/Advance_Leetcode/tree/master/0268-missing-number) |
 | [0455-assign-cookies](https://github.com/2468231/Advance_Leetcode/tree/master/0455-assign-cookies) |
 | [1288-remove-covered-intervals](https://github.com/2468231/Advance_Leetcode/tree/master/1288-remove-covered-intervals) |
 | [1331-rank-transform-of-an-array](https://github.com/2468231/Advance_Leetcode/tree/master/1331-rank-transform-of-an-array) |
@@ -124,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/2468231/Advance_Leetcode/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/2468231/Advance_Leetcode/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/2468231/Advance_Leetcode/tree/master/0200-number-of-islands) |
+| [0268-missing-number](https://github.com/2468231/Advance_Leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/2468231/Advance_Leetcode/tree/master/0283-move-zeroes) |
 | [0455-assign-cookies](https://github.com/2468231/Advance_Leetcode/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/2468231/Advance_Leetcode/tree/master/0485-max-consecutive-ones) |
@@ -165,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/2468231/Advance_Leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/2468231/Advance_Leetcode/tree/master/0009-palindrome-number) |
 | [0189-rotate-array](https://github.com/2468231/Advance_Leetcode/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/2468231/Advance_Leetcode/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/2468231/Advance_Leetcode/tree/master/0507-perfect-number) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/2468231/Advance_Leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/2468231/Advance_Leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -175,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/2468231/Advance_Leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/2468231/Advance_Leetcode/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/2468231/Advance_Leetcode/tree/master/0136-single-number) |
+| [0268-missing-number](https://github.com/2468231/Advance_Leetcode/tree/master/0268-missing-number) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/2468231/Advance_Leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/2468231/Advance_Leetcode/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 ## Simulation
@@ -231,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/2468231/Advance_Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
+| [0268-missing-number](https://github.com/2468231/Advance_Leetcode/tree/master/0268-missing-number) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/2468231/Advance_Leetcode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1631-path-with-minimum-effort](https://github.com/2468231/Advance_Leetcode/tree/master/1631-path-with-minimum-effort) |
 ## Heap (Priority Queue)
