@@ -187,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/2468231/Advance_Leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/2468231/Advance_Leetcode/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/2468231/Advance_Leetcode/tree/master/0048-rotate-image) |
+| [0069-sqrtx](https://github.com/2468231/Advance_Leetcode/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/2468231/Advance_Leetcode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/2468231/Advance_Leetcode/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/2468231/Advance_Leetcode/tree/master/0507-perfect-number) |
@@ -258,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/2468231/Advance_Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/2468231/Advance_Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/2468231/Advance_Leetcode/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/2468231/Advance_Leetcode/tree/master/0069-sqrtx) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/2468231/Advance_Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0268-missing-number](https://github.com/2468231/Advance_Leetcode/tree/master/0268-missing-number) |
 | [0540-single-element-in-a-sorted-array](https://github.com/2468231/Advance_Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
@@ -333,4 +335,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/2468231/Advance_Leetcode/tree/master/0075-sort-colors) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/2468231/Advance_Leetcode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
